@@ -3,3 +3,4 @@ evidence/easycrypt-2026.10-20261116/** -text
 evidence/easycrypt-2026.10-20261116/**/*.log -diff -whitespace
 evidence/easycrypt-2026.10-20261116/inputs/** -whitespace
 evidence/easycrypt-2026.10-20261116/proof-port.patch -whitespace
+*.ec linguist-language=EasyCrypt
